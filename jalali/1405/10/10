@@ -326,12 +326,12 @@
         "fa": "نشست"
       },
       "remark": {
-        "en": "Baggage Claim",
-        "fa": "دریافت بار"
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "نشست10:55 | دریافت بار"
+        "fa": "نشست10:55 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -388,6 +388,31 @@
               }
             ]
           }
+        },
+        {
+          "at": "2026-12-31T11:22:13+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              },
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست10:55 | دریافت بار"
+              },
+              {
+                "en": null,
+                "fa": "نشست10:55 | پایان دریافت بار"
+              }
+            ]
+          }
         }
       ]
     },
@@ -409,10 +434,13 @@
         "en": "Arrived",
         "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "نشست11:05"
+        "fa": "نشست11:05 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -459,6 +487,28 @@
               {
                 "en": null,
                 "fa": "نشست11:05"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T11:22:13+03:30",
+          "changes": {
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "نشست11:05"
+              },
+              {
+                "en": null,
+                "fa": "نشست11:05 | دریافت بار"
               }
             ]
           }
