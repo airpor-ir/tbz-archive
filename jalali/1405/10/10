@@ -680,7 +680,7 @@
       },
       "flight_type": "international",
       "scheduled": "2026-12-31T17:00:00",
-      "estimated": null,
+      "estimated": "2026-12-31T17:15:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -697,7 +697,17 @@
       "first_seen": "2026-12-31T02:21:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:11:35+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T17:15:00"
+            ]
+          }
+        }
+      ]
     },
     "SHI4376": {
       "flight_number": "SHI4376",
