@@ -1035,8 +1035,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T04:42:10+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T00:41:32+03:30",
+      "gone_at": "2027-01-01T01:01:45+03:30",
       "history": [
         {
           "at": "2026-12-31T22:21:30+03:30",
@@ -2943,8 +2943,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-31T05:22:10+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2027-01-01T00:41:32+03:30",
+      "gone_at": "2027-01-01T01:01:45+03:30",
       "history": [
         {
           "at": "2026-12-31T22:41:38+03:30",
