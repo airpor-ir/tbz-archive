@@ -567,8 +567,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T14:42:11+03:30",
@@ -627,8 +627,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T22:39:03+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T16:01:31+03:30",
@@ -723,8 +723,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T16:11:35+03:30",
@@ -832,8 +832,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T17:51:56+03:30",
@@ -958,8 +958,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T18:02:10+03:30",
@@ -1017,16 +1017,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T22:35:00",
-      "estimated": "2026-12-31T23:30:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T23:30:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد23:30"
+        "fa": "نشست23:30 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -1075,6 +1078,46 @@
               {
                 "en": null,
                 "fa": "تاخیردارد23:30"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T00:41:32+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T23:30:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T23:30:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد23:30"
+              },
+              {
+                "en": null,
+                "fa": "نشست23:30 | پایان دریافت بار"
               }
             ]
           }
@@ -1532,8 +1575,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T10:32:13+03:30",
@@ -1707,8 +1750,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T10:42:11+03:30",
@@ -1897,8 +1940,8 @@
       "board_registration": null,
       "board_aircraft": "B737-400",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T10:32:13+03:30",
@@ -2089,8 +2132,8 @@
       "board_registration": null,
       "board_aircraft": "733",
       "first_seen": "2026-12-30T21:39:36+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T13:43:17+03:30",
@@ -2269,8 +2312,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T15:52:14+03:30",
@@ -2449,8 +2492,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T16:51:35+03:30",
@@ -2624,8 +2667,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T17:11:49+03:30",
@@ -2745,8 +2788,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:21:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:21:34+03:30",
+      "gone_at": "2027-01-01T00:41:32+03:30",
       "history": [
         {
           "at": "2026-12-31T18:21:31+03:30",
@@ -2884,15 +2927,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T23:15:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+      "actual": "2027-01-01T00:25:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پروازکرد00:25"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -2933,6 +2976,39 @@
             "check_in_text": [
               null,
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T00:41:32+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T00:25:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد00:25"
+              }
             ]
           }
         }
