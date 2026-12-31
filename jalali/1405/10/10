@@ -403,16 +403,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T11:10:00",
-      "estimated": "2026-12-31T11:00:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T11:05:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست11:05"
       },
       "belt": null,
       "board_registration": null,
@@ -427,6 +427,39 @@
             "estimated": [
               null,
               "2026-12-31T11:00:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T11:12:22+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T11:00:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T11:05:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست11:05"
+              }
             ]
           }
         }
