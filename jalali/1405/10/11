@@ -96,6 +96,39 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "AXV7759": {
+      "flight_number": "AXV7759",
+      "airline": {
+        "en": "Ava Airlines",
+        "fa": "هواپیمایی آوا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T11:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "Cancelled",
+        "fa": "باطل شد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "باطل شد"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2026-12-31T17:01:35+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   }
 }
