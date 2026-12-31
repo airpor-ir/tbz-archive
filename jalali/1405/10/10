@@ -446,8 +446,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T23:01:50+03:30",
+      "gone_at": "2026-12-31T23:11:42+03:30",
       "history": [
         {
           "at": "2026-12-31T09:42:11+03:30",
