@@ -30,6 +30,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "AXV7758": {
+      "flight_number": "AXV7758",
+      "airline": {
+        "en": "Ava Airlines",
+        "fa": "هواپیمایی آوا"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T10:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "Cancelled",
+        "fa": "باطل شد"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "باطل شد"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "733",
+      "first_seen": "2026-12-31T16:01:31+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {

@@ -610,15 +610,18 @@
       "flight_type": "international",
       "scheduled": "2026-12-31T16:10:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2026-12-31T15:50:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست15:50 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -626,7 +629,44 @@
       "first_seen": "2026-12-30T22:39:03+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T16:01:31+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T15:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست15:50 | دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "TBZ6602": {
       "flight_number": "TBZ6602",
