@@ -440,7 +440,7 @@
         "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": "6",
+      "check_in_text": "5",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "EMB-14",
@@ -478,6 +478,15 @@
             "check_in_text": [
               null,
               "6"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:32:09+03:30",
+          "changes": {
+            "check_in_text": [
+              "6",
+              "5"
             ]
           }
         }
