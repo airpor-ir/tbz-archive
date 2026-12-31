@@ -53,7 +53,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:40:00",
-      "estimated": null,
+      "estimated": "2026-12-31T08:35:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -70,7 +70,17 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:12:09+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T08:35:00"
+            ]
+          }
+        }
+      ]
     },
     "IRA3481": {
       "flight_number": "IRA3481",
@@ -84,7 +94,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:55:00",
-      "estimated": null,
+      "estimated": "2026-12-31T08:45:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -101,7 +111,17 @@
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:12:09+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T08:45:00"
+            ]
+          }
+        }
+      ]
     },
     "IRB900": {
       "flight_number": "IRB900",
