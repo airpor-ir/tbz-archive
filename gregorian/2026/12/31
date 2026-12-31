@@ -1017,7 +1017,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T22:35:00",
-      "estimated": null,
+      "estimated": "2026-12-31T23:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "Delayed",
@@ -1026,7 +1026,7 @@
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد"
+        "fa": "تاخیردارد23:30"
       },
       "belt": null,
       "board_registration": null,
@@ -1056,6 +1056,25 @@
               {
                 "en": null,
                 "fa": "تاخیردارد"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T22:51:57+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T23:30:00"
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد23:30"
               }
             ]
           }
