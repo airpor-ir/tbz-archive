@@ -850,7 +850,7 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T18:45:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:30:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
@@ -867,7 +867,17 @@
       "first_seen": "2026-12-31T02:21:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T18:02:10+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:30:00"
+            ]
+          }
+        }
+      ]
     },
     "RAI7548": {
       "flight_number": "RAI7548",
