@@ -789,16 +789,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T17:25:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:00:00",
       "actual": null,
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Delayed",
+        "fa": "تاخیردارد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تاخیردارد18:00"
       },
       "belt": null,
       "board_registration": null,
@@ -806,7 +806,37 @@
       "first_seen": "2026-12-31T02:21:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T17:51:56+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:00:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تاخیردارد18:00"
+              }
+            ]
+          }
+        }
+      ]
     },
     "CPN046": {
       "flight_number": "CPN046",
