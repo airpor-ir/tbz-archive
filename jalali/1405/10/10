@@ -1201,8 +1201,8 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2026-12-30T20:44:59+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-31T21:41:50+03:30",
+      "gone_at": "2026-12-31T21:51:34+03:30",
       "history": [
         {
           "at": "2026-12-31T06:52:14+03:30",
