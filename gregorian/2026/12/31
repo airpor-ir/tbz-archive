@@ -96,16 +96,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T08:40:00",
-      "estimated": "2026-12-31T08:35:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T08:35:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست08:35"
       },
       "belt": null,
       "board_registration": null,
@@ -120,6 +120,39 @@
             "estimated": [
               null,
               "2026-12-31T08:35:00"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T08:42:14+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T08:35:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T08:35:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست08:35"
+              }
             ]
           }
         }
@@ -584,24 +617,58 @@
       "scheduled": "2026-12-31T10:05:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "12-13",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:44:59+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T08:42:14+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "12-13"
+            ]
+          }
+        }
+      ]
     },
     "SHI4377": {
       "flight_number": "SHI4377",
