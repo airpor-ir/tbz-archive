@@ -1,0 +1,215 @@
+{
+  "arrivals": {
+    "TBZ5602": {
+      "flight_number": "TBZ5602",
+      "registration": "EP-TAQ",
+      "type": "MD83",
+      "icao24": "735031",
+      "tracked_from": "2026-12-30T08:40:41+03:30",
+      "tracked_to": "2026-12-30T08:40:41+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "VRH5906": {
+      "flight_number": "VRH5906",
+      "registration": "EP-VAR",
+      "type": "B735",
+      "icao24": "735832",
+      "tracked_from": "2026-12-30T09:16:30+03:30",
+      "tracked_to": "2026-12-30T09:29:00+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "IRB900": {
+      "flight_number": "IRB900",
+      "registration": "EP-MDC",
+      "type": "MD82",
+      "icao24": "733483",
+      "tracked_from": "2026-12-30T09:41:58+03:30",
+      "tracked_to": "2026-12-30T09:41:58+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5616": {
+      "flight_number": "TBZ5616",
+      "registration": "EP-TAQ",
+      "type": "MD83",
+      "icao24": "735031",
+      "tracked_from": "2026-12-30T13:24:00+03:30",
+      "tracked_to": "2026-12-30T13:24:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRB9708": {
+      "flight_number": "IRB9708",
+      "registration": "EP-MDR",
+      "type": "A320",
+      "icao24": "733492",
+      "tracked_from": "2026-12-30T13:54:55+03:30",
+      "tracked_to": "2026-12-30T13:54:55+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "CPN046": {
+      "flight_number": "CPN046",
+      "registration": "EP-CPD",
+      "type": null,
+      "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5604": {
+      "flight_number": "TBZ5604",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7742": {
+      "flight_number": "AXV7742",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5606": {
+      "flight_number": "TBZ5606",
+      "registration": "EP-TAG",
+      "type": "B735",
+      "icao24": "735027",
+      "tracked_from": "2026-12-30T23:32:58+03:30",
+      "tracked_to": "2026-12-30T23:32:58+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "IRB9709": {
+      "flight_number": "IRB9709",
+      "registration": "EP-MDR",
+      "type": "A320",
+      "icao24": "733492",
+      "tracked_from": "2026-12-30T09:50:00+03:30",
+      "tracked_to": "2026-12-30T12:13:20+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5615": {
+      "flight_number": "TBZ5615",
+      "registration": "EP-TAQ",
+      "type": "MD83",
+      "icao24": "735031",
+      "tracked_from": "2026-12-30T10:30:00+03:30",
+      "tracked_to": "2026-12-30T10:30:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "VRH5907": {
+      "flight_number": "VRH5907",
+      "registration": "EP-VAR",
+      "type": "B735",
+      "icao24": "735832",
+      "tracked_from": "2026-12-30T12:18:35+03:30",
+      "tracked_to": "2026-12-30T14:13:13+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI7359": {
+      "flight_number": "SHI7359",
+      "registration": "EP-FSE",
+      "type": "B733",
+      "icao24": "731a65",
+      "tracked_from": "2026-12-30T13:13:13+03:30",
+      "tracked_to": "2026-12-30T14:13:24+03:30",
+      "sources": [
+        "adsb.lol"
+      ]
+    },
+    "IRB901": {
+      "flight_number": "IRB901",
+      "registration": "EP-MDC",
+      "type": "MD82",
+      "icao24": "733483",
+      "tracked_from": "2026-12-30T12:34:46+03:30",
+      "tracked_to": "2026-12-30T12:34:46+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "TBZ5603": {
+      "flight_number": "TBZ5603",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB937": {
+      "flight_number": "IRB937",
+      "registration": "EP-MDR",
+      "type": null,
+      "icao24": "733492",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN047": {
+      "flight_number": "CPN047",
+      "registration": "EP-CPD",
+      "type": null,
+      "icao24": "730e04",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5605": {
+      "flight_number": "TBZ5605",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "AXV7743": {
+      "flight_number": "AXV7743",
+      "registration": "EP-SAP",
+      "type": null,
+      "icao24": "734c30",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}

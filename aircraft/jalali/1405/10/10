@@ -1,0 +1,105 @@
+{
+  "arrivals": {
+    "PYA2324": {
+      "flight_number": "PYA2324",
+      "registration": "EP-PUO",
+      "type": null,
+      "icao24": "7342af",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB936": {
+      "flight_number": "IRB936",
+      "registration": "EP-MDR",
+      "type": null,
+      "icao24": "733492",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRA3481": {
+      "flight_number": "IRA3481",
+      "registration": "EP-IDF",
+      "type": null,
+      "icao24": "732486",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB900": {
+      "flight_number": "IRB900",
+      "registration": "EP-MDC",
+      "type": "MD82",
+      "icao24": "733483",
+      "tracked_from": "2026-12-31T09:03:21+03:30",
+      "tracked_to": "2026-12-31T09:03:21+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4356": {
+      "flight_number": "SHI4356",
+      "registration": "EP-FSI",
+      "type": "B733",
+      "icao24": "731a69",
+      "tracked_from": "2026-12-31T09:44:19+03:30",
+      "tracked_to": "2026-12-31T09:44:19+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "PYA2325": {
+      "flight_number": "PYA2325",
+      "registration": "EP-PUO",
+      "type": null,
+      "icao24": "7342af",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB9709": {
+      "flight_number": "IRB9709",
+      "registration": "EP-MDR",
+      "type": "A320",
+      "icao24": "733492",
+      "tracked_from": "2026-12-31T09:50:00+03:30",
+      "tracked_to": "2026-12-31T09:50:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRA3480": {
+      "flight_number": "IRA3480",
+      "registration": "EP-IDF",
+      "type": null,
+      "icao24": "732486",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRB937": {
+      "flight_number": "IRB937",
+      "registration": "EP-MDR",
+      "type": null,
+      "icao24": "733492",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
