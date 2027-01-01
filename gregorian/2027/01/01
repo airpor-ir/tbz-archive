@@ -13,15 +13,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T08:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T08:25:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست08:25 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +32,44 @@
       "first_seen": "2026-12-31T14:42:11+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T10:41:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T08:25:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست08:25 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AXV7758": {
       "flight_number": "AXV7758",
@@ -480,15 +520,15 @@
       "flight_type": "international",
       "scheduled": "2027-01-01T09:40:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T09:40:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
       "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پروازکرد09:40"
       },
       "gate": null,
       "check_in_text": null,
@@ -498,7 +538,37 @@
       "first_seen": "2026-12-31T15:42:45+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T10:41:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T09:40:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد09:40"
+              }
+            ]
+          }
+        }
+      ]
     },
     "AXV7759": {
       "flight_number": "AXV7759",
@@ -892,6 +962,39 @@
       "board_registration": null,
       "board_aircraft": "MDC-DC-9-82",
       "first_seen": "2027-01-01T03:21:53+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "SHI4357": {
+      "flight_number": "SHI4357",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-01T22:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-01T10:41:30+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
