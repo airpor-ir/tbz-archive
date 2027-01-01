@@ -257,6 +257,37 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "SHI7358": {
+      "flight_number": "SHI7358",
+      "airline": {
+        "en": "Sepehran Airlines",
+        "fa": "سپهران"
+      },
+      "airport": {
+        "en": "Istanbul",
+        "fa": "استانبول"
+      },
+      "flight_type": "international",
+      "scheduled": "2027-01-02T19:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-02T02:41:41+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
@@ -454,6 +485,105 @@
       "board_registration": null,
       "board_aircraft": "A320",
       "first_seen": "2027-01-02T01:21:33+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "CPN047": {
+      "flight_number": "CPN047",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T19:45:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-02T02:41:41+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "PRS5444": {
+      "flight_number": "PRS5444",
+      "airline": {
+        "en": "Pars Air",
+        "fa": "پارس"
+      },
+      "airport": {
+        "en": "Isfahan",
+        "fa": "اصفهان"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T20:00:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "CRJ200",
+      "first_seen": "2027-01-02T02:41:41+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
+    "NSN4639": {
+      "flight_number": "NSN4639",
+      "airline": {
+        "en": "Nasim Air",
+        "fa": "نسیم"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T20:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": "737",
+      "first_seen": "2027-01-02T02:41:41+03:30",
       "last_seen": null,
       "gone_at": null,
       "history": []
