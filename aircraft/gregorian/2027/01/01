@@ -1,0 +1,50 @@
+{
+  "arrivals": {
+    "IRB936": {
+      "flight_number": "IRB936",
+      "registration": "EP-MDR",
+      "type": null,
+      "icao24": "733492",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "TBZ5602": {
+      "flight_number": "TBZ5602",
+      "registration": "EP-TAQ",
+      "type": null,
+      "icao24": "735031",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "CPN046": {
+      "flight_number": "CPN046",
+      "registration": "EP-CAQ",
+      "type": null,
+      "icao24": "730c31",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "IRB937": {
+      "flight_number": "IRB937",
+      "registration": "EP-MDR",
+      "type": null,
+      "icao24": "733492",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
