@@ -139,10 +139,11 @@
       "registration": "EP-FSE",
       "type": "B733",
       "icao24": "731a65",
-      "tracked_from": "2026-12-30T13:13:13+03:30",
-      "tracked_to": "2026-12-30T14:13:24+03:30",
+      "tracked_from": "2026-12-30T11:50:00+03:30",
+      "tracked_to": "2026-12-30T14:13:54+03:30",
       "sources": [
-        "adsb.lol"
+        "adsb.lol",
+        "flightradar24"
       ]
     },
     "IRB901": {
